@@ -4,3 +4,7 @@ Build/
 *.csproj
 *.sln
 .DS_Store
+Logs/
+*.slnx
+UserSettings/
+.vscode/
