@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: aff58540edb995f44a30e539ec495c47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2756442132078898857
+    second: MaidaBiscuitLabel_0
+  - first:
+      213: -6485353506368995528
+    second: MaidaBiscuitLabel_1
+  - first:
+      213: 3589964770095501100
+    second: MaidaBiscuitLabel_2
+  - first:
+      213: -4885990019902330989
+    second: MaidaBiscuitLabel_3
+  - first:
+      213: 1090626501861094210
+    second: MaidaBiscuitLabel_4
+  - first:
+      213: -3810987151025555561
+    second: MaidaBiscuitLabel_5
+  - first:
+      213: -286112639690393111
+    second: MaidaBiscuitLabel_6
+  - first:
+      213: -943007237891757710
+    second: MaidaBiscuitLabel_7
+  - first:
+      213: -7406813109328064466
+    second: MaidaBiscuitLabel_8
+  - first:
+      213: 1996996541566878074
+    second: MaidaBiscuitLabel_9
+  - first:
+      213: 641932434291754257
+    second: MaidaBiscuitLabel_10
+  - first:
+      213: -3554213582555561284
+    second: MaidaBiscuitLabel_11
+  - first:
+      213: -2548838946767657081
+    second: MaidaBiscuitLabel_12
+  - first:
+      213: 2216489138161976227
+    second: MaidaBiscuitLabel_13
+  - first:
+      213: -4811320751371390555
+    second: MaidaBiscuitLabel_14
+  - first:
+      213: 2663857826541158736
+    second: MaidaBiscuitLabel_15
+  - first:
+      213: 4669496130800109150
+    second: MaidaBiscuitLabel_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_0
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1200
+        width: 1307
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aeab7ec389d04620800000000000000
+      internalID: 2756442132078898857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_1
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 931
+        width: 187
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fba0ac8556ff5a0800000000000000
+      internalID: -6485353506368995528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_2
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 912
+        width: 168
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f85bd10fd12d130800000000000000
+      internalID: 3589964770095501100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 908
+        width: 81
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3972e97c6f9713cb0800000000000000
+      internalID: -4885990019902330989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_4
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 909
+        width: 177
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243be0a660fa22f00800000000000000
+      internalID: 1090626501861094210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_5
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 931
+        width: 168
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7973b8ba067ac1bc0800000000000000
+      internalID: -3810987151025555561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_6
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 645
+        width: 160
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e93181f116870cf0800000000000000
+      internalID: -286112639690393111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_7
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 630
+        width: 82
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279e6d4d9e3c9e2f0800000000000000
+      internalID: -943007237891757710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_8
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 615
+        width: 132
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e205bc458b6b53990800000000000000
+      internalID: -7406813109328064466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_9
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 603
+        width: 156
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7107c526c1c6bb10800000000000000
+      internalID: 1996996541566878074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_10
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 624
+        width: 155
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11503cbd52a98e800800000000000000
+      internalID: 641932434291754257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_11
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 623
+        width: 82
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb248e3e395ecaec0800000000000000
+      internalID: -3554213582555561284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_12
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 645
+        width: 161
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787ab347b74b0acd0800000000000000
+      internalID: -2548838946767657081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_13
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 670
+        width: 131
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a308a0b02d82ce10800000000000000
+      internalID: 2216489138161976227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_14
+      rect:
+        serializedVersion: 2
+        x: 2271
+        y: 320
+        width: 7
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1fa02a441ca3db0800000000000000
+      internalID: -4811320751371390555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051412b549ce7f420800000000000000
+      internalID: 2663857826541158736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MaidaBiscuitLabel_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 2275
+        height: 654
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56c66cadf16dc040800000000000000
+      internalID: 4669496130800109150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MaidaBiscuitLabel_0: 2756442132078898857
+      MaidaBiscuitLabel_1: -6485353506368995528
+      MaidaBiscuitLabel_10: 641932434291754257
+      MaidaBiscuitLabel_11: -3554213582555561284
+      MaidaBiscuitLabel_12: -2548838946767657081
+      MaidaBiscuitLabel_13: 2216489138161976227
+      MaidaBiscuitLabel_14: -4811320751371390555
+      MaidaBiscuitLabel_15: 2663857826541158736
+      MaidaBiscuitLabel_16: 4669496130800109150
+      MaidaBiscuitLabel_2: 3589964770095501100
+      MaidaBiscuitLabel_3: -4885990019902330989
+      MaidaBiscuitLabel_4: 1090626501861094210
+      MaidaBiscuitLabel_5: -3810987151025555561
+      MaidaBiscuitLabel_6: -286112639690393111
+      MaidaBiscuitLabel_7: -943007237891757710
+      MaidaBiscuitLabel_8: -7406813109328064466
+      MaidaBiscuitLabel_9: 1996996541566878074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
